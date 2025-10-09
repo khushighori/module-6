@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Do While Loop Example</title>
+</head>
+<body>
+  <h2>Enter a number greater than 10</h2>
+
+  <script>
+    let number;
+
+    // do-while loop
+    do {
+      number = parseFloat(prompt("Enter a number greater than 10:"));
+    } while (number <= 10);
+
+    // When user enters number > 10
+    console.log("You entered: " + number);
+    document.write("<h3>You entered: " + number + " (which is greater than 10)</h3>");
+  </script>
+</body>
+</html>
