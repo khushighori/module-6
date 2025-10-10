@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Car Object Example</title>
+    
+</head>
+<body>
+  <div class="container">
+    <h2>Car Object Example</h2>
+    <p>Click the button below to view car details.</p>
+    <button onclick="showCarDetails()">Show Car Details</button>
+    <div id="output" class="output"></div>
+  </div>
+
+  <script>
+    let car = {
+      brand: "Toyota",
+      model: "Camry",
+      year: 2020
+    };
+
+    function showCarDetails() {
+      let details = `<strong>Brand:</strong> ${car.brand}<br>
+                     <strong>Model:</strong> ${car.model}<br>
+                     <strong>Year:</strong> ${car.year}`;
+
+      car.year = 2024;
+    
+      car.color = "Red";
+
+      details += `<br><br><em>After Update:</em><br>
+                  <strong>Year:</strong> ${car.year}<br>
+                  <strong>Color:</strong> ${car.color}`;
+
+      document.getElementById("output").innerHTML = details;
+      console.log(car);
+    }
+  </script>
+</body>
+</html>
