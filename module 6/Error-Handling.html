@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Try-Catch Example</title>
+</head>
+<body>
+
+  <h1>Try-Catch Division Example</h1>
+  <p id="result"></p>
+
+  <script>
+    try {
+      let a = 10;
+      let b = 0;
+
+      if (b === 0) {
+        throw new Error("Division by zero is not allowed!");
+      }
+
+      let result = a / b;
+      document.getElementById("result").innerHTML = "Result: " + result;
+
+    } catch (error) {
+      document.getElementById("result").innerHTML = "Error: " + error.message;
+    }
+  </script>
+
+</body>
+</html>
